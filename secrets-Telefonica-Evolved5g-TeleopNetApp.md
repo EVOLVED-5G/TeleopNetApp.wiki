@@ -25,6 +25,6 @@
 |low|Dominios expuestos|FROM dockerhub.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-TeleopNetApp/blob/3dc4c39863c271d5ea9867983a158794c66a7507/iac/slave/Dockerfile#L4-L4)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-TeleopNetApp/commit/3dc4c39863c271d5ea9867983a158794c66a7507)|Alejandro Molina Sanchez|2022-09-19 09:54|
 |low|Dominios expuestos|te --quiet https://artifactory.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-TeleopNetApp/blob/3dc4c39863c271d5ea9867983a158794c66a7507/iac/slave/Dockerfile#L77-L77)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-TeleopNetApp/commit/3dc4c39863c271d5ea9867983a158794c66a7507)|Alejandro Molina Sanchez|2022-09-19 09:54|
 ***
-Date: 2023-06-21
+Date: 2023-07-11
 
 
